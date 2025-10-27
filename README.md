@@ -7,43 +7,19 @@ A Flutter application for trending news and articles.
 ### Prerequisites
 - Flutter SDK (version 3.8.0 or higher)
 - Dart SDK
-- Android Studio or Xcode (for mobile development)
-- VS Code or Android Studio IDE
 
 ### Installation Steps
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd trendai_flutter
+   git clone https://github.com/TrendAiLab/TrendAi-flutter.git
+   cd trendai-flutter
    ```
 
 2. **Install dependencies**
    ```bash
    flutter pub get
    ```
-
-3. **Set up environment variables** (if needed)
-   - Create a `.env` file in the root directory
-   - Add any required configuration variables
-
-4. **Run the application**
-   ```bash
-   flutter run
-   ```
-
-### Additional Setup
-
-- **Generate code** (for freezed/json_serializable)
-  ```bash
-  flutter pub run build_runner build --delete-conflicting-outputs
-  ```
-
-- **Generate icons and splash screen**
-  ```bash
-  flutter pub run flutter_launcher_icons
-  flutter pub run flutter_native_splash:create
-  ```
 
 ## Folder Structure
 
